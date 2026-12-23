@@ -1,0 +1,92 @@
+﻿<UserControl x:Class="Monitor.UserControls.StageStatus.SubControl.ChamberLayoutControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:Monitor.UserControls.StageStatus.SubControl"
+             xmlns:helix="http://helix-toolkit.org/wpf"
+             mc:Ignorable="d"
+             d:DesignHeight="458" d:DesignWidth="582">
+    <Grid>
+        <helix:HelixViewport3D x:Name="viewPort3d" ZoomExtentsWhenLoaded="true" Grid.RowSpan="2" IsTextSearchCaseSensitive="True" >
+            <!-- Remember to add light to the scene -->
+            <!--<helix:CubeVisual3D x:Name="cube3" Transform="{helix:Translate 4,4,2}" Fill="#FFC6B6A5"/>
+            <helix:CombinedManipulator CanRotateX="False" CanRotateY="False" CanRotateZ="False" CanTranslateX="False" TargetTransform="{Binding Transform, ElementName=cube3}"/>　-->
+            <helix:DefaultLights/>
+
+            <helix:HelixViewport3D.Camera>
+                <PerspectiveCamera Position="-60.948,-246.224,250.826" LookDirection="148.929, 324.913, -195.060" UpDirection="-0.159,-0.348,0.924" />
+            </helix:HelixViewport3D.Camera>
+            
+        </helix:HelixViewport3D>
+
+
+        <Grid x:Name="TrayBlock" HorizontalAlignment="Left" VerticalAlignment="Top" Background="Transparent" Margin="10,0,0,0"  Opacity="1" IsHitTestVisible="True">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition></ColumnDefinition>
+                <ColumnDefinition MinWidth="50"></ColumnDefinition>
+                <ColumnDefinition></ColumnDefinition>
+            </Grid.ColumnDefinitions>
+            <Grid.RowDefinitions>
+                <RowDefinition></RowDefinition>
+                <RowDefinition></RowDefinition>
+                <RowDefinition></RowDefinition>
+                <RowDefinition></RowDefinition>
+                <RowDefinition></RowDefinition>
+                <RowDefinition></RowDefinition>
+                <RowDefinition></RowDefinition>
+                <RowDefinition></RowDefinition>
+            </Grid.RowDefinitions>
+            <TextBlock Grid.Row="0" Grid.Column="0" Grid.ColumnSpan="3" HorizontalAlignment="Center" Text="Actual Tray" />
+            <TextBlock Grid.Row="1" Grid.Column="0" Text="Position" Margin="5,0,4,0"/>
+            <TextBox x:Name="ActualPosition" Grid.Row="1" Grid.Column="1" BorderThickness="0" TextAlignment="Right" Background="{Binding Path=Background, RelativeSource={RelativeSource TemplatedParent}}"
+                         Text="{Binding Path=ActualPosition, ElementName=view1, StringFormat={}{0:f1}, FallbackValue=0.0}" />
+            <TextBlock Grid.Row="2" Grid.Column="0" Text="Velocity" Margin="5,0,4,0" />
+            <TextBox x:Name="ActualVelocity" Grid.Row="2" Grid.Column="1" BorderThickness="0" TextAlignment="Right" Background="{Binding Path=Background, RelativeSource={RelativeSource TemplatedParent}}"
+                         Text="{Binding Path=ActualVelocity, ElementName=view1, StringFormat={}{0:f1}, FallbackValue=0.0}" />
+            <TextBlock Grid.Row="3" Grid.Column="0" Text="Torque" Margin="5,0,4,0" />
+            <TextBox x:Name="ActualTorque" Grid.Row="3" Grid.Column="1" BorderThickness="0" TextAlignment="Right" Background="{Binding Path=Background, RelativeSource={RelativeSource TemplatedParent}}"
+                         Text="{Binding Path=ActualTorque, ElementName=view1, StringFormat={}{0:f1}, FallbackValue=0.0}" />
+            <TextBlock Grid.Row="4" Grid.Column="0" Text="LagDistance" Margin="5,0,4,0" />
+            <TextBox x:Name="LagDistance" Grid.Row="4" Grid.Column="1" BorderThickness="0" TextAlignment="Right" Background="{Binding Path=Background, RelativeSource={RelativeSource TemplatedParent}}"
+                         Text="{Binding Path=LagDistance, ElementName=view1, StringFormat={}{0:f1}, FallbackValue=0.0}" />
+            <TextBlock Grid.Row="5" Grid.Column="0" Text="CmdPosition" Margin="5,0,4,0" />
+            <TextBox x:Name="CmdPosition" Grid.Row="5" Grid.Column="1" BorderThickness="0" TextAlignment="Right" Background="{Binding Path=Background, RelativeSource={RelativeSource TemplatedParent}}"
+                         Text="{Binding Path=CmdPosition, ElementName=view1, StringFormat={}{0:f1}, FallbackValue=0.0}" IsReadOnlyCaretVisible="True" />
+            <TextBlock Grid.Row="6" Grid.Column="0" Text="Fault" Margin="5,0,4,0" />
+            <TextBox x:Name="DriverFault" Grid.Row="6" Grid.Column="1" BorderThickness="0" TextAlignment="Right" Background="{Binding Path=Background, RelativeSource={RelativeSource TemplatedParent}}"
+                         Text="{Binding Path=DriverFault, ElementName=view1, FallbackValue=False}" IsReadOnlyCaretVisible="True" />
+            <TextBlock Grid.Row="7" Grid.Column="0" Text="NozzleCount" Margin="5,0,4,0" />
+            <TextBox x:Name="NozzleCount" Grid.Row="7" Grid.Column="1" BorderThickness="0" TextAlignment="Right" Background="{Binding Path=Background, RelativeSource={RelativeSource TemplatedParent}}"
+                         Text="{Binding Path=DriverFault, ElementName=view1, FallbackValue=0}" IsReadOnlyCaretVisible="True" />
+        </Grid>
+        
+        <Grid x:Name="VacuumBlock" HorizontalAlignment="Right" VerticalAlignment="Top" Background="Transparent" Margin="10,0,0,0"  Opacity="1" IsHitTestVisible="True">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition></ColumnDefinition>
+                <ColumnDefinition MinWidth="50"></ColumnDefinition>
+                <ColumnDefinition></ColumnDefinition>
+            </Grid.ColumnDefinitions>
+            <Grid.RowDefinitions>
+                <RowDefinition></RowDefinition>
+                <RowDefinition></RowDefinition>
+                <RowDefinition></RowDefinition>
+                <RowDefinition></RowDefinition>
+                <RowDefinition></RowDefinition>
+            </Grid.RowDefinitions>
+            <TextBlock Grid.Row="0" Grid.Column="0" Grid.ColumnSpan="3" HorizontalAlignment="Center" Text="Vacuum(Kpa)" />
+            <TextBlock Grid.Row="1" Grid.Column="0" Text="Servo" Margin="5,0,4,0"/>
+            <TextBox x:Name="Servo" Grid.Row="1" Grid.Column="1" BorderThickness="0" TextAlignment="Right" Background="{Binding Path=Background, RelativeSource={RelativeSource TemplatedParent}}"
+                         Text="{Binding Path=Servo, ElementName=view1, StringFormat={}{0:f1}, FallbackValue=0.0}" />
+            <TextBlock Grid.Row="2" Grid.Column="0" Text="Lane1" Margin="5,0,4,0" />
+            <TextBox x:Name="Lane1" Grid.Row="2" Grid.Column="1" BorderThickness="0" TextAlignment="Right" Background="{Binding Path=Background, RelativeSource={RelativeSource TemplatedParent}}"
+                         Text="{Binding Path=Lane1, ElementName=view1, StringFormat={}{0:f1}, FallbackValue=0.0}" />
+            <TextBlock Grid.Row="3" Grid.Column="0" Text="Lane2" Margin="5,0,4,0" />
+            <TextBox x:Name="Lane2" Grid.Row="3" Grid.Column="1" BorderThickness="0" TextAlignment="Right" Background="{Binding Path=Background, RelativeSource={RelativeSource TemplatedParent}}"
+                         Text="{Binding Path=Lane2, ElementName=view1, StringFormat={}{0:f1}, FallbackValue=0.0}" />
+            <TextBlock Grid.Row="4" Grid.Column="0" Text="Lane3" Margin="5,0,4,0" />
+            <TextBox x:Name="Lane3" Grid.Row="4" Grid.Column="1" BorderThickness="0" TextAlignment="Right" Background="{Binding Path=Background, RelativeSource={RelativeSource TemplatedParent}}"
+                         Text="{Binding Path=Lane3, ElementName=view1, StringFormat={}{0:f1}, FallbackValue=0.0}" />
+        </Grid>
+    </Grid>
+</UserControl>

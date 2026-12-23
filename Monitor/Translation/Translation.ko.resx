@@ -1,0 +1,765 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="btGradeAdd" xml:space="preserve">
+    <value>추가</value>
+  </data>
+  <data name="btGradeDel" xml:space="preserve">
+    <value>삭제</value>
+  </data>
+  <data name="btnAlarmList" xml:space="preserve">
+    <value>알람 목록</value>
+  </data>
+  <data name="btnAlarmReset" xml:space="preserve">
+    <value>초기화</value>
+  </data>
+  <data name="btnApply" xml:space="preserve">
+    <value>적용</value>
+  </data>
+  <data name="btnApplyCali" xml:space="preserve">
+    <value>Cali. 데이터 적용</value>
+  </data>
+  <data name="btnBuzzerStop" xml:space="preserve">
+    <value>부저정지</value>
+  </data>
+  <data name="btnCaliContinue" xml:space="preserve">
+    <value>계속</value>
+  </data>
+  <data name="btnCaliCsvAllSave" xml:space="preserve">
+    <value>모든 스테이지</value>
+  </data>
+  <data name="btnCaliCsvSave" xml:space="preserve">
+    <value>최근 스테이지</value>
+  </data>
+  <data name="btnCaliPause" xml:space="preserve">
+    <value>일시정지</value>
+  </data>
+  <data name="btnCaliRun" xml:space="preserve">
+    <value>시작</value>
+  </data>
+  <data name="btnCaliStop" xml:space="preserve">
+    <value>정지</value>
+  </data>
+  <data name="btnCancel" xml:space="preserve">
+    <value>취소</value>
+  </data>
+  <data name="btnCapture" xml:space="preserve">
+    <value>캡쳐(*.csv)</value>
+  </data>
+  <data name="btnCDataSearch" xml:space="preserve">
+    <value>검색</value>
+  </data>
+  <data name="btnCDefaultSet1" xml:space="preserve">
+    <value>전압, 델타전압, 전류, 용량</value>
+  </data>
+  <data name="btnCDefaultSet2" xml:space="preserve">
+    <value>배터리 온도, 보드 온도, 결함, 시간</value>
+  </data>
+  <data name="btnCFileLoad" xml:space="preserve">
+    <value>파일 불러오기</value>
+  </data>
+  <data name="btnChamberOpenFolder" xml:space="preserve">
+    <value>SBC 폴더 열기</value>
+  </data>
+  <data name="btnChannelBoardReboot" xml:space="preserve">
+    <value>Ch 보드 재부팅</value>
+  </data>
+  <data name="btnChFWUpload" xml:space="preserve">
+    <value>FW 업로드</value>
+  </data>
+  <data name="btnCleanRun" xml:space="preserve">
+    <value>시작</value>
+  </data>
+  <data name="btnCleanStop" xml:space="preserve">
+    <value>정지</value>
+  </data>
+  <data name="btnClear" xml:space="preserve">
+    <value>제거</value>
+  </data>
+  <data name="btnClose" xml:space="preserve">
+    <value>닫기</value>
+  </data>
+  <data name="btnColorChange" xml:space="preserve">
+    <value>디스플레이 색상 설정</value>
+  </data>
+  <data name="btnConCodeList" xml:space="preserve">
+    <value>코드 목록</value>
+  </data>
+  <data name="btnConColorChange" xml:space="preserve">
+    <value>디스플레이 색상 설정</value>
+  </data>
+  <data name="btnConCsvSave" xml:space="preserve">
+    <value>파일 저장(*.csv)</value>
+  </data>
+  <data name="btnConFolderOpen" xml:space="preserve">
+    <value>폴더 열기</value>
+  </data>
+  <data name="btnConProcessInfo" xml:space="preserve">
+    <value>프로세스 정보</value>
+  </data>
+  <data name="btnContactData" xml:space="preserve">
+    <value>컨택 데이터</value>
+  </data>
+  <data name="btnCopy" xml:space="preserve">
+    <value>복사</value>
+  </data>
+  <data name="btnCylContinue" xml:space="preserve">
+    <value>계속</value>
+  </data>
+  <data name="btnCylinderAuto" xml:space="preserve">
+    <value>실린더 자동 설정</value>
+  </data>
+  <data name="btnCylinderStop" xml:space="preserve">
+    <value>실린더 후진</value>
+  </data>
+  <data name="btnCylPause" xml:space="preserve">
+    <value>일시정지</value>
+  </data>
+  <data name="btnCylRun" xml:space="preserve">
+    <value>시작</value>
+  </data>
+  <data name="btnCylSpdMan" xml:space="preserve">
+    <value>저장</value>
+  </data>
+  <data name="btnCylSpdProd" xml:space="preserve">
+    <value>저장</value>
+  </data>
+  <data name="btnCylStop" xml:space="preserve">
+    <value>정지</value>
+  </data>
+  <data name="btnDamperContinue" xml:space="preserve">
+    <value>계속</value>
+  </data>
+  <data name="btnDamperPause" xml:space="preserve">
+    <value>일시정지</value>
+  </data>
+  <data name="btnDamperRun" xml:space="preserve">
+    <value>시작</value>
+  </data>
+  <data name="btnDamperStop" xml:space="preserve">
+    <value>정지</value>
+  </data>
+  <data name="btnDataSearch" xml:space="preserve">
+    <value>검색</value>
+  </data>
+  <data name="btnDateSelect" xml:space="preserve">
+    <value>날짜 선택</value>
+  </data>
+  <data name="btnDefaultSet" xml:space="preserve">
+    <value>고정값 설정</value>
+  </data>
+  <data name="btnDefaultSet1" xml:space="preserve">
+    <value>상태, 전압, PM 전압, 전류, 용량, 배터리 온도</value>
+  </data>
+  <data name="btnDefaultSet2" xml:space="preserve">
+    <value>상태, 모드, 시간, 정지상태, 보드 온도, 결함 상태</value>
+  </data>
+  <data name="btnDMC" xml:space="preserve">
+    <value>DMC</value>
+  </data>
+  <data name="btnDownHoldTime" xml:space="preserve">
+    <value>저장</value>
+  </data>
+  <data name="btnEquipmentInit" xml:space="preserve">
+    <value>초기화</value>
+  </data>
+  <data name="btnErrorBoxSet" xml:space="preserve">
+    <value>선택</value>
+  </data>
+  <data name="btnErrorLog" xml:space="preserve">
+    <value>에러 기록</value>
+  </data>
+  <data name="btnFactoryInit" xml:space="preserve">
+    <value>공장 초기화</value>
+  </data>
+  <data name="btnFanAllApply" xml:space="preserve">
+    <value>모든 스테이지 적용</value>
+  </data>
+  <data name="btnFanApply" xml:space="preserve">
+    <value>선택된 스테이지 적용</value>
+  </data>
+  <data name="btnFanSet" xml:space="preserve">
+    <value>설정(수동)</value>
+  </data>
+  <data name="btnFanStatusDefault" xml:space="preserve">
+    <value>고정</value>
+  </data>
+  <data name="btnFanStatusOff" xml:space="preserve">
+    <value>끄기</value>
+  </data>
+  <data name="btnFanStatusOn" xml:space="preserve">
+    <value>켜기</value>
+  </data>
+  <data name="btnFatRun" xml:space="preserve">
+    <value>시작</value>
+  </data>
+  <data name="btnFatStop" xml:space="preserve">
+    <value>정지</value>
+  </data>
+  <data name="btnFileLoad" xml:space="preserve">
+    <value>파일 불러오기</value>
+  </data>
+  <data name="btnFMSChamberGet" xml:space="preserve">
+    <value>불러오기</value>
+  </data>
+  <data name="btnFMSChamberSet" xml:space="preserve">
+    <value>저장</value>
+  </data>
+  <data name="btnFmsLoadReq" xml:space="preserve">
+    <value>로드 요청</value>
+  </data>
+  <data name="btnFmsLoadStop" xml:space="preserve">
+    <value>정지</value>
+  </data>
+  <data name="btnFMSSet" xml:space="preserve">
+    <value>설정</value>
+  </data>
+  <data name="btnFmsTest" xml:space="preserve">
+    <value>보내기</value>
+  </data>
+  <data name="btnFmsUnloadReq" xml:space="preserve">
+    <value>언로드 요청</value>
+  </data>
+  <data name="btnForceStop" xml:space="preserve">
+    <value>강제 정지</value>
+  </data>
+  <data name="btnFWUpload" xml:space="preserve">
+    <value>FW 업로드</value>
+  </data>
+  <data name="btnHVMonitor" xml:space="preserve">
+    <value>HV 모니터링</value>
+  </data>
+  <data name="btnIdleInitial" xml:space="preserve">
+    <value>장비 초기화</value>
+  </data>
+  <data name="btnIdleRun" xml:space="preserve">
+    <value>시작</value>
+  </data>
+  <data name="btnIdleStop" xml:space="preserve">
+    <value>정지</value>
+  </data>
+  <data name="btnLoadContact" xml:space="preserve">
+    <value>컨택데이터 불러오기</value>
+  </data>
+  <data name="btnLoadLastSet" xml:space="preserve">
+    <value>마지막 설정 불러오기</value>
+  </data>
+  <data name="btnLoadResult" xml:space="preserve">
+    <value>결과데이터 불러오기</value>
+  </data>
+  <data name="btnLoadResultData" xml:space="preserve">
+    <value>결과 데이터 불러오기</value>
+  </data>
+  <data name="btnLogin" xml:space="preserve">
+    <value>로그인</value>
+  </data>
+  <data name="btnLogOpen" xml:space="preserve">
+    <value>로그 열기</value>
+  </data>
+  <data name="btnLogout" xml:space="preserve">
+    <value>로그 아웃</value>
+  </data>
+  <data name="btnMain" xml:space="preserve">
+    <value>메인</value>
+  </data>
+  <data name="btnMaintenance" xml:space="preserve">
+    <value>유지보수</value>
+  </data>
+  <data name="btnManageEquipment" xml:space="preserve">
+    <value>장치 관리</value>
+  </data>
+  <data name="btnManual" xml:space="preserve">
+    <value>Manual Port</value>
+  </data>
+  <data name="btnMasBdFWVersion" xml:space="preserve">
+    <value>버전 불러오기</value>
+  </data>
+  <data name="btnMasterBoardReboot" xml:space="preserve">
+    <value>재부팅</value>
+  </data>
+  <data name="btnMESChamberGet" xml:space="preserve">
+    <value>불러오기</value>
+  </data>
+  <data name="btnMESChamberRcpSet" xml:space="preserve">
+    <value>레시피 저장</value>
+  </data>
+  <data name="btnMESChamberSet" xml:space="preserve">
+    <value>저장</value>
+  </data>
+  <data name="btnMESManualRun" xml:space="preserve">
+    <value>홀더 &amp;&amp; 레시피</value>
+  </data>
+  <data name="btnMesTest" xml:space="preserve">
+    <value>보내기</value>
+  </data>
+  <data name="btnModeSet" xml:space="preserve">
+    <value>저장</value>
+  </data>
+  <data name="btnNext" xml:space="preserve">
+    <value>다음 스텝</value>
+  </data>
+  <data name="btnNotApplyCali" xml:space="preserve">
+    <value>미적용</value>
+  </data>
+  <data name="btnOK" xml:space="preserve">
+    <value>확인</value>
+  </data>
+  <data name="btnOpenFolder" xml:space="preserve">
+    <value>폴더 열기</value>
+  </data>
+  <data name="btnOperateEquipment" xml:space="preserve">
+    <value>장비 조작</value>
+  </data>
+  <data name="btnOSPbatchAll" xml:space="preserve">
+    <value>모든 스텝에 적용</value>
+  </data>
+  <data name="btnOSPbatchSame" xml:space="preserve">
+    <value>같은 모드에 적용</value>
+  </data>
+  <data name="btnPackML" xml:space="preserve">
+    <value>PackML</value>
+  </data>
+  <data name="btnPaste" xml:space="preserve">
+    <value>붙여넣기</value>
+  </data>
+  <data name="btnPause" xml:space="preserve">
+    <value>일시정지</value>
+  </data>
+  <data name="btnPauseToStart" xml:space="preserve">
+    <value>재개</value>
+  </data>
+  <data name="btnProcessInfo" xml:space="preserve">
+    <value>레시피 정보</value>
+  </data>
+  <data name="btnRawDown" xml:space="preserve">
+    <value>Raw 데이터 받기</value>
+  </data>
+  <data name="btnRcpInfo" xml:space="preserve">
+    <value>레시피 정보</value>
+  </data>
+  <data name="btnRcpWrite" xml:space="preserve">
+    <value>쓰기(테스트)</value>
+  </data>
+  <data name="btnRDefaultSet1" xml:space="preserve">
+    <value>전압, 사전전압, 전류, 용량, 시간</value>
+  </data>
+  <data name="btnRDefaultSet2" xml:space="preserve">
+    <value>모드, 배터리 온도, 보드 온도, 정지상태, 결함</value>
+  </data>
+  <data name="btnReadSet" xml:space="preserve">
+    <value>설정 불러오기</value>
+  </data>
+  <data name="btnRealtimeChannel" xml:space="preserve">
+    <value>실시간 채널</value>
+  </data>
+  <data name="btnRealtimeChart" xml:space="preserve">
+    <value>실시간 차트</value>
+  </data>
+  <data name="btnRecipeClear" xml:space="preserve">
+    <value>초기화</value>
+  </data>
+  <data name="btnRecipeDelete" xml:space="preserve">
+    <value>삭제</value>
+  </data>
+  <data name="btnRecipeEdit" xml:space="preserve">
+    <value>레시피 편집</value>
+  </data>
+  <data name="btnRecipeSave" xml:space="preserve">
+    <value>저장</value>
+  </data>
+  <data name="btnRefresh" xml:space="preserve">
+    <value>새로고침</value>
+  </data>
+  <data name="btnRemoteOff" xml:space="preserve">
+    <value>자동</value>
+  </data>
+  <data name="btnRepeatIO" xml:space="preserve">
+    <value>반복IO</value>
+  </data>
+  <data name="btnReset" xml:space="preserve">
+    <value>초기화</value>
+  </data>
+  <data name="btnResetCleanCnt" xml:space="preserve">
+    <value>초기화</value>
+  </data>
+  <data name="btnResultData" xml:space="preserve">
+    <value>결과 데이터</value>
+  </data>
+  <data name="btnRsCodeList" xml:space="preserve">
+    <value>코드 목록</value>
+  </data>
+  <data name="btnRsCsvSave" xml:space="preserve">
+    <value>결과 파일 저장(*.csv)</value>
+  </data>
+  <data name="btnRsFolderOpen" xml:space="preserve">
+    <value>결과 폴더 열기</value>
+  </data>
+  <data name="btnRsProcessInfo" xml:space="preserve">
+    <value>레시피 정보</value>
+  </data>
+  <data name="btnRTCodeList" xml:space="preserve">
+    <value>코드 목록</value>
+  </data>
+  <data name="btnRTProcessInfo" xml:space="preserve">
+    <value>레시피 정보</value>
+  </data>
+  <data name="btnRun" xml:space="preserve">
+    <value>시작</value>
+  </data>
+  <data name="btnSafetyRun" xml:space="preserve">
+    <value>시작</value>
+  </data>
+  <data name="btnSave" xml:space="preserve">
+    <value>적용</value>
+  </data>
+  <data name="btnSearch" xml:space="preserve">
+    <value>검색</value>
+  </data>
+  <data name="btnSearchData" xml:space="preserve">
+    <value>데이터 찾기</value>
+  </data>
+  <data name="btnSeqDelay" xml:space="preserve">
+    <value>저장</value>
+  </data>
+  <data name="btnServoValueP" xml:space="preserve">
+    <value>저장</value>
+  </data>
+  <data name="btnServoValueV" xml:space="preserve">
+    <value>저장</value>
+  </data>
+  <data name="btnSet" xml:space="preserve">
+    <value>저장</value>
+  </data>
+  <data name="btnSetErrorRange" xml:space="preserve">
+    <value>에러 범위 설정</value>
+  </data>
+  <data name="btnSetPoint" xml:space="preserve">
+    <value>간격 범위 설정</value>
+  </data>
+  <data name="btnShutterContinue" xml:space="preserve">
+    <value>계속</value>
+  </data>
+  <data name="btnShutterPause" xml:space="preserve">
+    <value>일시정지</value>
+  </data>
+  <data name="btnShutterRun" xml:space="preserve">
+    <value>시작</value>
+  </data>
+  <data name="btnShutterStop" xml:space="preserve">
+    <value>정지</value>
+  </data>
+  <data name="btnStageStatus" xml:space="preserve">
+    <value>스테이지 상태</value>
+  </data>
+  <data name="btnStart" xml:space="preserve">
+    <value>시작</value>
+  </data>
+  <data name="btnStop" xml:space="preserve">
+    <value>정지</value>
+  </data>
+  <data name="btnSystem" xml:space="preserve">
+    <value>시스템 설정</value>
+  </data>
+  <data name="btnTrayContinue" xml:space="preserve">
+    <value>계속</value>
+  </data>
+  <data name="btnTrayDownPos" xml:space="preserve">
+    <value>저장</value>
+  </data>
+  <data name="btnTrayPause" xml:space="preserve">
+    <value>일시정지</value>
+  </data>
+  <data name="btnTrayRun" xml:space="preserve">
+    <value>시작</value>
+  </data>
+  <data name="btnTrayStop" xml:space="preserve">
+    <value>정지</value>
+  </data>
+  <data name="btnTrayUpPos1" xml:space="preserve">
+    <value>저장</value>
+  </data>
+  <data name="btnTrayUpPos2" xml:space="preserve">
+    <value>저장</value>
+  </data>
+  <data name="btnTrayUpPos3" xml:space="preserve">
+    <value>저장</value>
+  </data>
+  <data name="btnTrayUpPos4" xml:space="preserve">
+    <value>저장</value>
+  </data>
+  <data name="btnTrayUpPos5" xml:space="preserve">
+    <value>저장</value>
+  </data>
+  <data name="btnUnhold" xml:space="preserve">
+    <value>일시정지 해제</value>
+  </data>
+  <data name="btnUpHoldTime" xml:space="preserve">
+    <value>저장</value>
+  </data>
+  <data name="btnUserBayFloorSet" xml:space="preserve">
+    <value>수동(Bay &amp;&amp; Floor) 설정</value>
+  </data>
+  <data name="btnUserConfigEdit" xml:space="preserve">
+    <value>편집</value>
+  </data>
+  <data name="btnVacOffsetRead" xml:space="preserve">
+    <value>불러오기</value>
+  </data>
+  <data name="btnVacOffsetWrite" xml:space="preserve">
+    <value>저장</value>
+  </data>
+  <data name="btnVacuSetting" xml:space="preserve">
+    <value>진공 설정</value>
+  </data>
+  <data name="btnVelocity" xml:space="preserve">
+    <value>저장</value>
+  </data>
+  <data name="btnViewChart" xml:space="preserve">
+    <value>그래프 보기</value>
+  </data>
+  <data name="btUserAdd" xml:space="preserve">
+    <value>추가</value>
+  </data>
+  <data name="btUserDel" xml:space="preserve">
+    <value>삭제</value>
+  </data>
+  <data name="lbStatus" xml:space="preserve">
+    <value>상태</value>
+  </data>
+  <data name="togCalCylinderOff" xml:space="preserve">
+    <value>교정 실린더 후진</value>
+  </data>
+  <data name="togCalCylinderOn" xml:space="preserve">
+    <value>교정 실린더 전진</value>
+  </data>
+  <data name="togCalPowerOff" xml:space="preserve">
+    <value>교정 전원 끔</value>
+  </data>
+  <data name="togCalPowerOn" xml:space="preserve">
+    <value>교정 전원 켬</value>
+  </data>
+  <data name="togDamperOff" xml:space="preserve">
+    <value>댐퍼 닫힘</value>
+  </data>
+  <data name="togDamperOn" xml:space="preserve">
+    <value>댐퍼 열림</value>
+  </data>
+  <data name="togDoorCenter1Off" xml:space="preserve">
+    <value>전면 문1 닫힘</value>
+  </data>
+  <data name="togDoorCenter1On" xml:space="preserve">
+    <value>전면 문1 열림</value>
+  </data>
+  <data name="togDoorCenter2Off" xml:space="preserve">
+    <value>전면 문2 닫힘</value>
+  </data>
+  <data name="togDoorCenter2On" xml:space="preserve">
+    <value>전면 문2 열림</value>
+  </data>
+  <data name="togDoorInletOff" xml:space="preserve">
+    <value>안쪽 문 닫힘</value>
+  </data>
+  <data name="togDoorInletOn" xml:space="preserve">
+    <value>안쪽 문 열림</value>
+  </data>
+  <data name="togDoorOutletOff" xml:space="preserve">
+    <value>바깥쪽 문 닫힘</value>
+  </data>
+  <data name="togDoorOutletOn" xml:space="preserve">
+    <value>바깥쪽 문 열림</value>
+  </data>
+  <data name="togDriveEnableOff" xml:space="preserve">
+    <value>드라이버 제어 비활성</value>
+  </data>
+  <data name="togDriveEnableOn" xml:space="preserve">
+    <value>드라이버 제어 활성</value>
+  </data>
+  <data name="togFrontAlignOff" xml:space="preserve">
+    <value>전면 정렬 후진</value>
+  </data>
+  <data name="togFrontAlignOn" xml:space="preserve">
+    <value>전면 정렬 전진</value>
+  </data>
+  <data name="togHvPowerOff" xml:space="preserve">
+    <value>인버터 전원 끔</value>
+  </data>
+  <data name="togHvPowerOn" xml:space="preserve">
+    <value>인버터 전원 켬</value>
+  </data>
+  <data name="togJogEnableOff" xml:space="preserve">
+    <value>조그 제어 비활성</value>
+  </data>
+  <data name="togJogEnableOn" xml:space="preserve">
+    <value>조그 제어 활성</value>
+  </data>
+  <data name="togMainVacuumOff" xml:space="preserve">
+    <value>메인 진공 닫힘</value>
+  </data>
+  <data name="togMainVacuumOn" xml:space="preserve">
+    <value>메인 진공 열림</value>
+  </data>
+  <data name="togShutterOff" xml:space="preserve">
+    <value>셔터 닫힘</value>
+  </data>
+  <data name="togShutterOn" xml:space="preserve">
+    <value>셔터 열림</value>
+  </data>
+  <data name="togSideAlignOff" xml:space="preserve">
+    <value>측면 정렬 후진</value>
+  </data>
+  <data name="togSideAlignOn" xml:space="preserve">
+    <value>측면 정렬 전진</value>
+  </data>
+  <data name="togVacuumLane1Off" xml:space="preserve">
+    <value>진공 Lane1 닫힘</value>
+  </data>
+  <data name="togVacuumLane1On" xml:space="preserve">
+    <value>진공 Lane1 열림</value>
+  </data>
+  <data name="togVacuumLane2Off" xml:space="preserve">
+    <value>진공 Lane2 닫힘</value>
+  </data>
+  <data name="togVacuumLane2On" xml:space="preserve">
+    <value>진공 Lane2 열림</value>
+  </data>
+  <data name="togVacuumLane3Off" xml:space="preserve">
+    <value>진공 Lane3 닫힘</value>
+  </data>
+  <data name="togVacuumLane3On" xml:space="preserve">
+    <value>진공 Lane3 열림</value>
+  </data>
+  <data name="togVentLane1Off" xml:space="preserve">
+    <value>벤트 Lane1 닫힘</value>
+  </data>
+  <data name="togVentLane1On" xml:space="preserve">
+    <value>벤트 Lane1 열림</value>
+  </data>
+  <data name="togVentLane2Off" xml:space="preserve">
+    <value>벤트 Lane2 닫힘</value>
+  </data>
+  <data name="togVentLane2On" xml:space="preserve">
+    <value>벤트 Lane2 열림</value>
+  </data>
+  <data name="togVentLane3Off" xml:space="preserve">
+    <value>벤트 Lane3 닫힘</value>
+  </data>
+  <data name="togVentLane3On" xml:space="preserve">
+    <value>벤트 Lane3 열림</value>
+  </data>
+</root>
